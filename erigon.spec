@@ -1,7 +1,7 @@
-%global git_commit 8a3f3b2c7a34429f101e9a9d05b861120c8e4d77
+%global git_commit 0c8ba465bd6377e548dc7ab573adb43c1d6f0cd0
 
 Name:           erigon
-Version:        3.8.2
+Version:        3.8.3
 Release:        %autorelease
 Summary:        A very efficient next-generation Ethereum execution client
 License:        LGPL-3.0-only
